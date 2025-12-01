@@ -1,0 +1,120 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB 7p5mm
+Abaqus Learning Edition 2025
+Begin Analysis Input File Processor
+2025-11-03 8:48:45 AM
+Run pre.exe
+2025-11-03 8:49:14 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+2025-11-03 8:49:14 AM
+Run standard.exe
+2025-11-03 8:49:36 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+2025-11-03 8:49:36 AM
+Run SMASimUtility.exe
+2025-11-03 8:49:36 AM
+End SIM Wrap-up
+!!! EXCEPTION:
+!!!   System Error RemoveDirectory: Access is denied.
+
+!!! TRACEBACK:
+!!!   SMASimUttFileUtils::RemoveDir
+!!!   SMASimFileCleaner::Teardown
+!!!   SMASimFileCleaner_Teardown
+!!!   ffi_prep_go_closure
+!!!   ffi_call_go
+!!!   ffi_call
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   PyObject_MakeTpCall
+!!!   PyEval_EvalFrameDefault
+!!!   PyEval_Vector
+!!!   PyFunction_Vectorcall
+!!!   PyCell_Set
+!!!   PyCell_Set
+!!!   PyEval_EvalFrameDefault
+!!!   PyEval_Vector
+!!!   PyFunction_Vectorcall
+!!!   PyCell_Set
+!!!   PyCell_Set
+!!!   PyEval_EvalFrameDefault
+!!!   PyEval_Vector
+!!!   PyFunction_Vectorcall
+!!!   PyCell_Set
+!!!   PyCell_Set
+!!!   PyEval_EvalFrameDefault
+!!!   PyEval_Vector
+!!!   PyEval_EvalCode
+!!!   PyErr_Display
+!!!   PyErr_Display
+!!!   PyErr_Display
+!!!   PyRun_SimpleFileObject
+!!!   PyRun_AnyFileObject
+!!!   Py_RunMain
+!!!   Py_RunMain
+!!!   Py_RunMain
+!!!   Py_RunMain
+!!!   Py_Main
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   BaseThreadInitThunk
+!!!   RtlUserThreadStart
+!!! EXCEPTION:
+!!!   System Error RemoveDirectory: Access is denied.
+
+!!! TRACEBACK:
+!!!   SMASimUttFileUtils::RemoveDir
+!!!   SMASimInterface_initializeC
+!!!   _CxxFrameHandler4
+!!!   <stack frame not available>
+!!!   RtlCaptureContext2
+!!!   SMASimFileCleaner::Teardown
+!!!   SMASimFileCleaner_Teardown
+!!!   ffi_prep_go_closure
+!!!   ffi_call_go
+!!!   ffi_call
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   PyObject_MakeTpCall
+!!!   PyEval_EvalFrameDefault
+!!!   PyEval_Vector
+!!!   PyFunction_Vectorcall
+!!!   PyCell_Set
+!!!   PyCell_Set
+!!!   PyEval_EvalFrameDefault
+!!!   PyEval_Vector
+!!!   PyFunction_Vectorcall
+!!!   PyCell_Set
+!!!   PyCell_Set
+!!!   PyEval_EvalFrameDefault
+!!!   PyEval_Vector
+!!!   PyFunction_Vectorcall
+!!!   PyCell_Set
+!!!   PyCell_Set
+!!!   PyEval_EvalFrameDefault
+!!!   PyEval_Vector
+!!!   PyEval_EvalCode
+!!!   PyErr_Display
+!!!   PyErr_Display
+!!!   PyErr_Display
+!!!   PyRun_SimpleFileObject
+!!!   PyRun_AnyFileObject
+!!!   Py_RunMain
+!!!   Py_RunMain
+!!!   Py_RunMain
+!!!   Py_RunMain
+!!!   Py_Main
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   BaseThreadInitThunk
+!!!   RtlUserThreadStart
+!!! Error in SMASimFileCleaner::RemoveDir "System Error RemoveDirectory: Access is denied.
+"
+!!! Failure to delete directory: "C:\Users\sneha\OneDrive\Desktop\conneting lug\convergence study\7p5mm.simdir"
+Abaqus JOB 7p5mm COMPLETED
